@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Client\\public",
+    "\\Client\\public\\image",
+    "\\Server\\Controller",
+    "\\Server\\Models",
+    "\\Server\\routes",
+    "\\Server\\services"
+  ],
+  "SelectedNode": "\\Server",
+  "PreviewInSolutionExplorer": false
+}
